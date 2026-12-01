@@ -1,0 +1,433 @@
+/* Simple colors used throughout the page. */
+:root {
+  --ink: #24233b;
+  --muted: #403b9a;
+  --purple: #342363;
+  --purple-dark: #5239ba;
+  --cream: #fffaf1;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  color: var(--ink);
+  background: #fff;
+  font-family: "Trebuchet MS", Arial, sans-serif;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.site-header {
+  min-height: 76px;
+  padding: 0 7%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  background: #fff;
+}
+
+.store-name {
+  font-size: 1.35rem;
+  font-weight: 800;
+  letter-spacing: -0.06em;
+}
+
+.store-name span {
+  color: #ff8d70;
+}
+
+.main-nav {
+  display: flex;
+  gap: 34px;
+  color: #646276;
+  font-size: 0.94rem;
+}
+
+.main-nav a:hover,
+.main-nav a:focus-visible {
+  color: var(--purple);
+}
+
+.cart-button {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  border: 0;
+  border-radius: 999px;
+  padding: 10px 16px;
+  color: var(--ink);
+  background: #f2efff;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.cart-count {
+  min-width: 22px;
+  height: 22px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  color: #fff;
+  background: var(--purple);
+  font-size: 0.78rem;
+}
+
+.welcome {
+  min-height: 470px;
+  padding: 60px 10%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 50px;
+  overflow: hidden;
+  background: var(--cream);
+}
+
+.welcome-copy {
+  max-width: 490px;
+}
+
+.eyebrow {
+  margin: 0 0 13px;
+  color: var(--purple);
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+}
+
+.welcome h1 {
+  margin: 0;
+  font-size: clamp(2.8rem, 6vw, 4.7rem);
+  line-height: 1.04;
+  letter-spacing: -0.07em;
+}
+
+.welcome h1 span {
+  color: var(--purple);
+}
+
+.welcome-text {
+  max-width: 380px;
+  margin: 22px 0 27px;
+  color: var(--muted);
+  font-size: 1.05rem;
+  line-height: 1.7;
+}
+
+.shop-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 20px;
+  padding: 14px 21px;
+  border-radius: 8px;
+  color: #fff;
+  background: var(--purple);
+  font-weight: 700;
+  transition: background 0.2s, transform 0.2s;
+}
+
+.shop-button:hover {
+  transform: translateY(-2px);
+  background: var(--purple-dark);
+}
+
+.welcome-art {
+  position: relative;
+  width: min(42vw, 430px);
+  height: 330px;
+  flex: 0 0 auto;
+  transform: rotate(3deg);
+}
+
+.welcome-art img {
+  width: 100%;
+  height: 100%;
+  border: 10px solid #fff;
+  border-radius: 48% 52% 43% 57% / 49% 42% 58% 51%;
+  object-fit: cover;
+  box-shadow: 0 20px 45px #392b241c;
+}
+
+.art-sticker {
+  position: absolute;
+  right: -15px;
+  bottom: 0;
+  width: 93px;
+  height: 93px;
+  display: grid;
+  place-content: center;
+  border-radius: 50%;
+  color: var(--ink);
+  background: #ffcf59;
+  font-size: 1rem;
+  font-weight: 900;
+  line-height: 1.1;
+  text-align: center;
+  transform: rotate(9deg);
+}
+
+.shoe-section {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 78px 7% 86px;
+}
+
+.section-heading {
+  margin-bottom: 30px;
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 25px;
+}
+
+.section-heading h2 {
+  margin: 0;
+  font-size: clamp(2rem, 4vw, 2.8rem);
+  letter-spacing: -0.06em;
+}
+
+.section-heading > p {
+  margin: 0 0 7px;
+  color: var(--muted);
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.product-card {
+  min-width: 0;
+  padding: 10px 10px 15px;
+  border: 1px solid #f0eef3;
+  border-radius: 13px;
+  background: #fff;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.product-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 32px #29213b12;
+}
+
+.product-image {
+  position: relative;
+  height: 190px;
+  overflow: hidden;
+  border-radius: 9px;
+}
+
+.image-peach { background: #fff0e8; }
+.image-lilac { background: #f0edff; }
+.image-yellow { background: #fff7d9; }
+.image-blue { background: #e8f4ff; }
+
+.product-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  mix-blend-mode: multiply;
+}
+
+.product-tag {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  padding: 6px 9px;
+  border-radius: 999px;
+  color: var(--purple-dark);
+  background: #fff;
+  font-size: 0.68rem;
+  font-weight: 800;
+}
+
+.product-info {
+  padding: 15px 3px 13px;
+  display: flex;
+  align-items: start;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.product-info h3 {
+  margin: 0;
+  font-size: 1rem;
+}
+
+.product-type {
+  margin: 5px 0 0;
+  color: var(--muted);
+  font-size: 0.78rem;
+}
+
+.price {
+  margin: 0;
+  font-weight: 800;
+}
+
+.add-button {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ded8f8;
+  border-radius: 7px;
+  color: var(--purple-dark);
+  background: #f7f5ff;
+  font: inherit;
+  font-size: 0.88rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: color 0.2s, background 0.2s;
+}
+
+.add-button:hover,
+.add-button:focus-visible {
+  color: #fff;
+  background: var(--purple);
+}
+
+.about-section {
+  padding: 35px 7%;
+  background: #f5f2ff;
+  text-align: center;
+}
+
+.about-section p {
+  margin: 0;
+  color: #55516d;
+  font-size: 1.05rem;
+}
+
+.about-section span {
+  color: #ff8d70;
+}
+
+.site-footer {
+  padding: 26px 7%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.site-footer p {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+/* Adjust the shoe grid and welcome section for smaller screens. */
+@media (max-width: 850px) {
+  .welcome {
+    padding-right: 7%;
+    padding-left: 7%;
+    gap: 25px;
+  }
+
+  .welcome-art {
+    width: 36vw;
+    height: 280px;
+  }
+
+  .product-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+  }
+}
+
+@media (max-width: 600px) {
+  .site-header {
+    min-height: 68px;
+    padding: 0 5%;
+  }
+
+  .main-nav {
+    gap: 14px;
+    font-size: 0.82rem;
+  }
+
+  .store-name {
+    font-size: 1.1rem;
+  }
+
+  .cart-button {
+    gap: 6px;
+    padding: 8px 10px;
+    font-size: 0.85rem;
+  }
+
+  .welcome {
+    min-height: 0;
+    padding: 52px 7% 45px;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .welcome-art {
+    width: 85%;
+    height: 230px;
+    align-self: center;
+  }
+
+  .art-sticker {
+    right: -12px;
+    width: 78px;
+    height: 78px;
+    font-size: 0.85rem;
+  }
+
+  .shoe-section {
+    padding: 58px 5% 62px;
+  }
+
+  .section-heading {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .product-grid {
+    gap: 12px;
+  }
+
+  .product-card {
+    padding: 7px 7px 10px;
+  }
+
+  .product-image {
+    height: 145px;
+  }
+
+  .product-info h3 {
+    font-size: 0.9rem;
+  }
+
+  .product-type {
+    font-size: 0.7rem;
+  }
+}
+
+@media (max-width: 370px) {
+  .main-nav {
+    gap: 9px;
+  }
+
+  .main-nav a {
+    font-size: 0.75rem;
+  }
+
+  .store-name {
+    font-size: 1rem;
+  }
+}

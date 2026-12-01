@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sunny Steps Shoe Shop</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Store name, navigation links, and cart count. -->
+  <header class="site-header">
+    <a class="store-name" href="#home">Vickson Steps<span>.</span></a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#home">Home</a>
+      <a href="#shoes">Shop</a>
+      <a href="#about">About</a>
+    </nav>
+    <button class="cart-button" id="cart-button" type="button" aria-label="Shopping cart">
+      Cart <span class="cart-count" id="cart-count" aria-live="polite">0</span>
+    </button>
+  </header>
+
+  <main>
+    <!-- Welcome section with a button that jumps to the shoe collection. -->
+    <section class="welcome" id="home">
+      <div class="welcome-copy">
+        <p class="eyebrow">A little sunshine for your feet</p>
+        <h1>Find your happy<br>place to <span>step.</span></h1>
+        <p class="welcome-text">
+          Comfy favorites and feel-good colors, made for wherever the day takes you.
+        </p>
+        <a class="shop-button" href="#shoes">Shop Now <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="welcome-art">
+        <img
+          src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=1000&q=85"
+          alt="Bright red sneaker against a colorful background">
+        <span class="art-sticker">Good<br>vibes<br>only!</span>
+      </div>
+    </section>
+
+    <!-- Each product card shows a shoe, its name, price, and Add to Cart button. -->
+    <section class="shoe-section" id="shoes">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Step into something good</p>
+          <h2>Our happy feet</h2>
+        </div>
+        <p>Four feel-good picks for every kind of day.</p>
+      </div>
+
+      <div class="product-grid">
+        <article class="product-card">
+          <div class="product-image image-peach">
+            <img
+              src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=700&q=85"
+              alt="Red and white running sneaker">
+            <span class="product-tag">Bestseller</span>
+          </div>
+          <div class="product-info">
+            <div>
+              <h3>Cloud Runner</h3>
+              <p class="product-type">Everyday sneaker</p>
+            </div>
+            <p class="price">&#8358;68</p>
+          </div>
+          <button class="add-button" type="button">Add to Cart</button>
+        </article>
+
+        <article class="product-card">
+          <div class="product-image image-lilac">
+            <img
+              src="https://images.unsplash.com/photo-1543163521-1bf539c55dd2?auto=format&fit=crop&w=700&q=85"
+              alt="Stylish pair of casual shoes">
+          </div>
+          <div class="product-info">
+            <div>
+              <h3>Weekend Walk</h3>
+              <p class="product-type">Easy-going classic</p>
+            </div>
+            <p class="price">&#8358;74</p>
+          </div>
+          <button class="add-button" type="button">Add to Cart</button>
+        </article>
+        
+        <article class="product-card">
+          <div class="product-image image-yellow">
+            <img
+              src="https://images.unsplash.com/photo-1495555961986-6d4c1ecb7be3?auto=format&fit=crop&w=700&q=85"
+              alt="White low-top sneaker">
+          </div>
+          <div class="product-info">
+            <div>
+              <h3>Sunny Side</h3>
+              <p class="product-type">Lightweight favorite</p>
+            </div>
+            <p class="price">&#8358;62</p>
+          </div>
+          <button class="add-button" type="button">Add to Cart</button>
+        </article>
+
+        <article class="product-card">
+          <div class="product-image image-blue">
+            <img
+              src="https://images.unsplash.com/photo-1552346154-21d32810aba3?auto=format&fit=crop&w=700&q=85"
+              alt="Colorful blue and white sneaker">
+            <span class="product-tag">New</span>
+          </div>
+          <div class="product-info">
+            <div>
+              <h3>Play Day</h3>
+              <p class="product-type">Color-pop sneaker</p>
+            </div>
+            <p class="price">&#8358;500,000</p>
+          </div>
+          <button class="add-button" type="button">Add to Cart</button>
+        </article>
+      </div>
+    </section>
+
+    <section class="about-section" id="about">
+      <p>Made for little adventures, big plans, and everything in between. <span>♡</span></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="store-name" href="#home">Vickson Steps<span>.</span></a>
+    <p>Take the scenic route.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
